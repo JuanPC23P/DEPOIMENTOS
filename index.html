@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Depoimentos de Clientes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      margin: 0;
+      padding: 40px 20px;
+    }
+
+    .depoimento {
+      width: 90%;
+      max-width: 600px;
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px 30px;
+      margin: auto;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .depoimento + .depoimento {
+      margin-top: 40px; /* Desafio extra: espaçamento entre cards */
+    }
+
+    blockquote {
+      font-style: italic;
+      color: #555;
+      font-size: 18px;
+      border-left: 4px solid #ccc;
+      padding-left: 16px;
+      margin: 0 0 16px 0;
+    }
+
+    .autor {
+      font-weight: bold;
+      text-align: right;
+      margin: 0;
+    }
+
+    .estrelas {
+      color: gold;
+      font-size: 20px;
+      text-align: right;
+      display: block;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="depoimento">
+    <blockquote>
+      Esse produto superou todas as minhas expectativas! A entrega foi rápida e o atendimento excelente.
+    </blockquote>
+    <p class="autor">Maria Oliveira</p>
+    <span class="estrelas">⭐️⭐️⭐️⭐️⭐️</span>
+  </div>
+
+  <div class="depoimento">
+    <blockquote>
+      Muito bom! Qualidade impecável, com certeza recomendo para quem está buscando custo-benefício.
+    </blockquote>
+    <p class="autor">Carlos Pereira</p>
+    <span class="estrelas">⭐️⭐️⭐️⭐️</span>
+  </div>
+
+</body>
+</html>
